@@ -1,0 +1,6 @@
+{
+  "name": "Cyborg Evolution Landing Page",
+  "description": "A single-page futuristic landing page with cybernetic aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
